@@ -8,12 +8,11 @@
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = DevOps 
 LOCATION    = colombo
-PUBLIC_REPOS = 10
-COMMUNITY   = 2 followers</code></pre>
+PUBLIC_REPOS = 11
 
-software engineering undergraduate. 
+computer science with data science undergraduate. 
 
 ## Uptime in motion
 
